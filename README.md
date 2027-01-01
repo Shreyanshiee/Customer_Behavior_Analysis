@@ -52,3 +52,7 @@ This repository demonstrates a complete analytics workflow from raw transaction 
 
 License
 Distributed under the MIT License.
+
+## Dashboard Preview
+<img width="1292" height="707" alt="dasboard_ss" src="https://github.com/user-attachments/assets/2adccb5d-926e-4af1-b60b-3aacf6effef6" />
+
